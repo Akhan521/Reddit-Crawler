@@ -1,10 +1,10 @@
-# 🕷️ Reddit Crawler & Search App
+# Reddit Crawler & Search App
 
 **An end-to-end Reddit crawler and search engine** that scrapes Reddit posts, filters them by keywords, enriches with external page titles, and enables full-text search using PyLucene, all wrapped in a minimal, searchable web app.
 
 ---
 
-## 📌 What is This Project?
+## What is This Project?
 
 This project combines **web crawling**, **natural language data collection**, **indexing**, and **information retrieval** into one cohesive pipeline.
 
@@ -17,7 +17,7 @@ It allows you to:
 
 ---
 
-## 💡 Why We Built It
+## Why We Built It
 
 We wanted to build a lightweight Reddit crawler and search engine from scratch. We were curious about:
 - How to collect and clean Reddit data in bulk
@@ -26,7 +26,7 @@ We wanted to build a lightweight Reddit crawler and search engine from scratch. 
 
 ---
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 - **Python**: Reddit crawling, data preprocessing, and Flask web server
 - **PRAW**: Python Reddit API Wrapper
@@ -37,7 +37,7 @@ We wanted to build a lightweight Reddit crawler and search engine from scratch. 
 
 ---
 
-## 🧠 Key Features
+## Key Features
 
 | Feature                       | Description                                                                 |
 |------------------------------|-----------------------------------------------------------------------------|
@@ -51,13 +51,13 @@ We wanted to build a lightweight Reddit crawler and search engine from scratch. 
 
 ---
 
-## 🖥️ Demo
+## Demo
 
 https://github.com/user-attachments/assets/98df88a3-2e69-4b7f-9e23-d682d4c1b21b
 
 ---
 
-## 🔎 What We Learned
+## What We Learned
 
 ### Technical Lessons
 - How to **scrape large datasets** using PRAW and parallel threads with rate limiting
@@ -74,7 +74,7 @@ https://github.com/user-attachments/assets/98df88a3-2e69-4b7f-9e23-d682d4c1b21b
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```bash
 Reddit-Search-App/
@@ -94,11 +94,11 @@ Reddit-Search-App/
 
 ---
 
-## 🛠️ Getting Started
+## Getting Started
 
 Follow the steps below to run the project on your machine.
 
-### 🕸️ Note: Crawling-Only Users
+### Note: Crawling-Only Users
 
 If you **only want to crawl Reddit data** and are **not interested in searching through it using our web app**, you can **skip all steps involving PyLucene setup** and the **Flask search interface**.
 
@@ -109,7 +109,7 @@ In other words:
 
 This makes the project easier to use for data gathering without requiring any Java or Lucene installation.
 
-### ✅ Prerequisites
+### Prerequisites
 
 Ensure the following are installed:
 
@@ -196,7 +196,7 @@ Ensure the following are installed:
   
 ---
 
-## 💡 Reflections
+## Reflections
 
 This project taught us how to build a working IR system, including crawling, parsing, indexing, and querying real-world Reddit data. We:
   - Gained hands-on experience with multi-threaded scraping and API rate limiting
@@ -208,7 +208,7 @@ Most importantly, we deepened our understanding of information retrieval, and ho
 
 ---
 
-## 👤 Authors
+## Authors
 
 **Aamir Khan**: [GitHub](https://github.com/Akhan521) || **Ihsan Sarwar**: [GitHub](https://github.com/IhsanSarwar) || **Jyro Jimenez**: [GitHub](https://github.com/jyroball) || **Jonathan Jin**: [GitHub](https://github.com/jjin1407)
 
@@ -216,7 +216,7 @@ Most importantly, we deepened our understanding of information retrieval, and ho
 
 ## Support Us!
 
-If you found this project interesting, feel free to ⭐ the repository! Thank you for your time and reading about our project.
+If you found this project interesting, feel free to star the repository! Thank you for your time and reading about our project.
 
 We’d love to hear your feedback, questions, and ideas, so reach out anytime.
    
