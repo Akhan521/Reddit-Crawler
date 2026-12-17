@@ -1,18 +1,18 @@
 # Reddit Crawler & Search App
 
-**An end-to-end Reddit crawler and search engine** that scrapes Reddit posts, filters them by keywords, enriches with external page titles, and enables full-text search using PyLucene, all wrapped in a minimal, searchable web app.
+A Reddit crawler and search engine. It collects Reddit posts and comments that match your keywords, adds the titles of any pages they link to, and indexes everything with Apache Lucene so you can search it in a small Flask web app.
 
 ---
 
 ## What is This Project?
 
-This project combines **web crawling**, **natural language data collection**, **indexing**, and **information retrieval** into one cohesive pipeline.
+This project ties together **web crawling**, **data collection**, **indexing** and **search**.
 
 It allows you to:
 - Crawl Reddit posts and comments across multiple subreddits
 - Filter by keywords and target a data collection size (in MB)
 - Save enriched Reddit data (with linked page titles) into JSON
-- Index this data using **Apache Lucene** (Information Retrieval Technique)
+- Index this data with **Apache Lucene**
 - Search the indexed content through a **web interface (Flask)**
 
 ---
@@ -31,7 +31,7 @@ We wanted to build a lightweight Reddit crawler and search engine from scratch. 
 - **Python**: Reddit crawling, data preprocessing, and Flask web server
 - **PRAW**: Python Reddit API Wrapper
 - **ThreadPoolExecutor**: Parallel subreddit crawling
-- **Apache Lucene + PyLucene**: Powerful full-text indexing and search
+- **Apache Lucene + PyLucene**: Full-text indexing and search
 - **Flask**: Web app to search and display results
 - **HTML/Jinja**: Search + results templates
 
@@ -41,12 +41,12 @@ We wanted to build a lightweight Reddit crawler and search engine from scratch. 
 
 | Feature                       | Description                                                                 |
 |------------------------------|-----------------------------------------------------------------------------|
-| Multi-threaded Crawling    | Efficiently scrape multiple subreddits in parallel                         |
+| Multi-threaded Crawling    | Scrapes several subreddits in parallel                                     |
 | Keyword Filtering          | Only save posts and comments that match your keyword list                  |
 | Linked Page Titles         | Automatically extract page titles for any external links inside posts      |
-| Robust Error Handling      | Handles invalid subreddits, rate limits, and duplicates                    |
+| Error Handling             | Handles invalid subreddits, rate limits, and duplicates                    |
 | JSON Output                | Saves data in clean newline-delimited JSON (~10MB per file)                |
-| Full-Text Search Engine    | Index Reddit content using PyLucene for lightning-fast querying            |
+| Full-Text Search Engine    | Indexes Reddit content with PyLucene so you can search it                  |
 | Simple Web App             | Enter a search query and browse matching Reddit posts/comments             |
 
 ---
@@ -61,7 +61,7 @@ https://github.com/user-attachments/assets/98df88a3-2e69-4b7f-9e23-d682d4c1b21b
 
 ### Technical Lessons
 - How to **scrape large datasets** using PRAW and parallel threads with rate limiting
-- Using **Lucene** via PyLucene to build fast, custom search engines
+- Using **Lucene** through PyLucene to build a search engine
 - Parsing external pages to enrich data using **BeautifulSoup**
 - Clean data processing and storage techniques (deduplication, chunking)
 - Building a Flask app that integrates with a search backend
@@ -146,11 +146,11 @@ Ensure the following are installed:
    mkdir reddit_data
    ```
 
-4. Run The Reddit Crawler
+3. Run The Reddit Crawler
    
    Use the provided shell script:
    ```bash
-   /crawler.sh subreddits.txt keywords.txt reddit_data 30
+   ./crawler.sh subreddits.txt keywords.txt reddit_data 30
    ```
    > Note: The last argument is the size (in MB) of data you want to collect (e.g. 30 MB of data).
    
@@ -160,7 +160,7 @@ Ensure the following are installed:
      - Enrich posts by extracting titles from linked pages
      - Stop once it collects at least 30MB of data (adjustable)
   
-5. Index the Data with PyLucene
+4. Index the Data with PyLucene
    
    Once data is collected, index it using:
    ```bash
@@ -172,7 +172,7 @@ Ensure the following are installed:
      - Builds a Lucene index for our search engine
      - Indexes fields like title, body, author, subreddit, and score
   
-7. Launch the Search App
+5. Launch the Search App
    
    To start the web UI:
    ```bash
@@ -189,7 +189,7 @@ Ensure the following are installed:
      - Get the top 10 Reddit matches with title, author, and body
      - Click “Back to Search” to run another query
   
-9. (Optional) Customize Your Crawl
+6. (Optional) Customize Your Crawl
    - Add more subreddits to subreddits.txt
    - Add new filters to keywords.txt
    - Increase or decrease target scrape size by modifying the last argument (e.g., 30 = 30MB)
@@ -202,9 +202,9 @@ This project taught us how to build a working IR system, including crawling, par
   - Gained hands-on experience with multi-threaded scraping and API rate limiting
   - Learned how to use Apache Lucene via PyLucene for indexing and searching large corpora
   - Built a lightweight search app to visualize results of scraping
-  - Applied error handling and clean code structure for scalability and modularity
+  - Kept the code modular, with error handling throughout
 
-Most importantly, we deepened our understanding of information retrieval, and how data pipelines can power real-time search over unstructured content.
+Most of all, it gave us a much better feel for how information retrieval works, from raw data to search results.
 
 ---
 
@@ -214,7 +214,7 @@ Most importantly, we deepened our understanding of information retrieval, and ho
 
 ---
 
-## Support Us!
+## Support Us
 
 If you found this project interesting, feel free to star the repository! Thank you for your time and reading about our project.
 
